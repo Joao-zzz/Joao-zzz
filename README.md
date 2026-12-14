@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/dark-forest-realistic.jpg" width="100%" alt="Floresta realista e sombria sob uma lua vermelha" />
+  <img src="assets/dark-forest-fog-name.jpg" width="100%" alt="Joao-zzz formado pela névoa em uma floresta sombria sob uma lua vermelha" />
 </div>
 
 <h3 align="center">Desenvolvedor em Formação | Futuro Full Stack Developer</h3>
