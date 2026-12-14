@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/dark-forest-fog-animation.gif" width="100%" alt="Joao-zzz surgindo e se dissolvendo como névoa em uma floresta sombria sob uma lua vermelha" />
+  <img src="assets/dark-forest-fog-animation-red.gif" width="100%" alt="Joao-zzz surgindo e se dissolvendo como névoa em uma floresta sombria sob uma lua vermelha" />
 </div>
 
 <div align="center">
