@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="52" viewBox="0 0 700 52" role="img" aria-label="Always learning. Always building.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#030605"/>
+      <stop offset="0.52" stop-color="#0b1711"/>
+      <stop offset="1" stop-color="#18060a"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8e2dc"/>
+      <stop offset="0.55" stop-color="#f2f5f1"/>
+      <stop offset="0.82" stop-color="#e8c7ca"/>
+      <stop offset="1" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7f1d1d" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#7f1d1d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="698" height="50" rx="25" fill="url(#bg)" stroke="#3f151b"/>
+  <path d="M42 26 L49 19 L56 26 L49 33 Z" fill="#991b1b"/>
+  <path d="M644 26 L651 19 L658 26 L651 33 Z" fill="#991b1b"/>
+  <text x="350" y="34" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="24" font-style="italic" letter-spacing="1.4" fill="url(#ink)">Always learning. Always building.</text>
+</svg>

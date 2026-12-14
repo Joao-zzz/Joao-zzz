@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="Desenvolvedor em Formação | Futuro Full Stack Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#030605"/>
+      <stop offset="0.52" stop-color="#0b1711"/>
+      <stop offset="1" stop-color="#18060a"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8e2dc"/>
+      <stop offset="0.55" stop-color="#f2f5f1"/>
+      <stop offset="0.82" stop-color="#e8c7ca"/>
+      <stop offset="1" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7f1d1d" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#7f1d1d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="70" rx="14" fill="url(#bg)" stroke="#3f151b"/>
+  <rect x="90" y="0" width="720" height="2" fill="url(#ember)"/>
+  <path d="M48 36 L56 28 L64 36 L56 44 Z" fill="#991b1b"/>
+  <path d="M836 36 L844 28 L852 36 L844 44 Z" fill="#991b1b"/>
+  <text x="450" y="45" text-anchor="middle" font-family="Georgia, 'Times New Roman', Times, serif" font-size="27" letter-spacing="1.1" fill="url(#ink)">Desenvolvedor em Formação | Futuro Full Stack Developer</text>
+</svg>

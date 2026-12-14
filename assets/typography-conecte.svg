@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Conecte-se comigo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#030605"/>
+      <stop offset="0.52" stop-color="#0b1711"/>
+      <stop offset="1" stop-color="#18060a"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8e2dc"/>
+      <stop offset="0.55" stop-color="#f2f5f1"/>
+      <stop offset="0.82" stop-color="#e8c7ca"/>
+      <stop offset="1" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="ember" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7f1d1d" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#dc2626"/>
+      <stop offset="1" stop-color="#7f1d1d" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="54" rx="12" fill="url(#bg)" stroke="#26362c"/>
+  <rect x="1" y="8" width="5" height="40" rx="2.5" fill="#b91c2e"/>
+  <text x="34" y="38" font-family="Georgia, 'Times New Roman', Times, serif" font-size="28" font-style="italic" letter-spacing="0.8" fill="url(#ink)">Conecte-se comigo</text>
+  <line x1="690" y1="28" x2="838" y2="28" stroke="#7d9b84" stroke-opacity="0.32"/>
+  <path d="M852 28 L858 22 L864 28 L858 34 Z" fill="#991b1b"/>
+</svg>
