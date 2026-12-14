@@ -1,21 +1,26 @@
 <div align="center">
-  <img src="assets/dark-forest-fog-name.jpg" width="100%" alt="Joao-zzz formado pela névoa em uma floresta sombria sob uma lua vermelha" />
+  <img src="assets/dark-forest-fog-animation.gif" width="100%" alt="Joao-zzz surgindo e se dissolvendo como névoa em uma floresta sombria sob uma lua vermelha" />
 </div>
 
-<h3 align="center">Desenvolvedor em Formação | Futuro Full Stack Developer</h3>
+<div align="center">
+  <img src="assets/typography-title.svg" width="100%" alt="Desenvolvedor em Formação | Futuro Full Stack Developer" />
+</div>
 
-### Sobre mim
-- Desenvolvimento Web
-- Full Stack Development
-- Inteligência Artificial
+<img src="assets/typography-sobre.svg" width="100%" alt="Sobre mim" />
 
-### Tecnologias e habilidades
+<p align="center">
+  ✦&nbsp;&nbsp;Desenvolvimento Web&nbsp;&nbsp;✦<br />
+  ✦&nbsp;&nbsp;Full Stack Development&nbsp;&nbsp;✦<br />
+  ✦&nbsp;&nbsp;Inteligência Artificial&nbsp;&nbsp;✦
+</p>
+
+<img src="assets/typography-tecnologias.svg" width="100%" alt="Tecnologias e habilidades" />
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,python&theme=dark" alt="HTML, CSS, JavaScript, React, Git, GitHub e Python" />
 </p>
 
-### Conecte-se comigo
+<img src="assets/typography-conecte.svg" width="100%" alt="Conecte-se comigo" />
 
 <p align="center">
   <a href="https://github.com/Joao-zzz">
@@ -28,7 +33,9 @@
 
 ---
 
-<p align="center"><em>Always learning. Always building.</em></p>
+<div align="center">
+  <img src="assets/typography-quote.svg" width="78%" alt="Always learning. Always building." />
+</div>
 
 <!--
 **Joao-zzz/Joao-zzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
