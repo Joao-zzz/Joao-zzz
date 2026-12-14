@@ -1,31 +1,34 @@
+<div align="center">
+  <img src="assets/dark-forest-banner.svg" width="100%" alt="Floresta sombria sob uma lua vermelha" />
+</div>
 
+<h3 align="center">Desenvolvedor em Formação | Futuro Full Stack Developer</h3>
 
-###  Desenvolvedor em Formação | Futuro Full Stack Developer
+### Sobre mim
+- Desenvolvimento Web
+- Full Stack Development
+- Inteligência Artificial
 
+### Tecnologias e habilidades
 
-###  Sobre mim
--  Desenvolvimento Web
--  Full Stack Development
--  Inteligência Artificial
-
-###  Tecnologias e habilidades
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,python" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github,python&theme=dark" alt="HTML, CSS, JavaScript, React, Git, GitHub e Python" />
 </p>
 
-###  Conecte-se comigo
+### Conecte-se comigo
 
-<a href="https://github.com/Joao-zzz">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://linkedin.com/in/jonhlopes">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<p align="center">
+  <a href="https://github.com/Joao-zzz">
+    <img src="https://img.shields.io/badge/GitHub-7F1D1D?style=for-the-badge&logo=github&logoColor=F3F4F1" alt="GitHub" />
+  </a>
+  <a href="https://linkedin.com/in/jonhlopes">
+    <img src="https://img.shields.io/badge/LinkedIn-163024?style=for-the-badge&logo=linkedin&logoColor=F3F4F1" alt="LinkedIn" />
+  </a>
+</p>
 
 ---
 
- *Always learning. Always building.*
+<p align="center"><em>Always learning. Always building.</em></p>
 
 <!--
 **Joao-zzz/Joao-zzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
